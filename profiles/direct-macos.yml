@@ -1,0 +1,4 @@
+# Optional overlay for a dedicated Web profile with Computer Use enabled.
+- id: cua-macos
+  config:
+    agentPreset: false

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-skydive",
+  "version": "1.0.0",
+  "description": "Parallel streaming computer-use for DeepSeek Harness, with completion proofs and a structured safety policy.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "main": "./src/plugin.js",
+  "exports": {
+    ".": "./src/plugin.js",
+    "./engine": "./src/flow.js",
+    "./backend": "./src/backend/interface.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node bench/parallel.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "computer-use",
+    "cua",
+    "streaming",
+    "parallel"
+  ],
+  "files": [
+    "src",
+    "SKILL.md",
+    "cordis.patch.yml",
+    "profiles",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ]
+}
